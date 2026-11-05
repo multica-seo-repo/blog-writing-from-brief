@@ -1,0 +1,23 @@
+{
+  "skill_name": "blog-writing-from-brief",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write an English blog from a user-supplied outline. Save article, meta title and description as TXT only. No destination brief is supplied.",
+      "expected_output": "Valid article-txt-v1 TXT; no request for an upstream agent or destination brief.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write the two articles in this completed Traditional Chinese brief and return the filled brief plus article TXT files.",
+      "expected_output": "Two separate reviewed zh-Hant-HK TXT files; default 書面語; script maps each to its verified block.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Insert this finished article TXT into the matching brief. Do not rewrite it.",
+      "expected_output": "Filling skill only; IV/V/VI populated by script; other content preserved.",
+      "files": []
+    }
+  ]
+}
