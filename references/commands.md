@@ -27,3 +27,5 @@ If metadata has a pixel limit, use an authorized rendering tool with explicit
 font family, size, weight, fallback and scale recorded in notes. An unspecified
 profile can support only a labelled estimate. Never assert a pixel pass from
 character length. Report unresolved constraints without inventing a pass.
+
+After TXT validation, run `python3 <skill-dir>/scripts/check_toc.py <article.txt>`; add `--required` when the task/source requires a TOC. This validates clean paragraph entries, exact heading labels, all FAQ questions and conclusion in article order.
